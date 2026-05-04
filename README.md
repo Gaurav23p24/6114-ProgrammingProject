@@ -1,5 +1,5 @@
 # LZW Compression
-**Gaurav Patel**
+**Gaurav Patel - 801426641 - gpatel23@charlotte.edu**
 ITCS 6114/8114 - Programming Project 1
 
 ---
